@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Welcome to Dashboard 🎉</h2>
+        <p id="username"></p>
+        <button onclick="logout()">Logout</button>
+    </div>
+
+    <script>
+        document.getElementById("username").textContent =
+            "Hello, " + localStorage.getItem("name");
+
+        function logout() {
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+</html>
